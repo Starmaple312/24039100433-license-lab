@@ -1,4 +1,4 @@
-# 课程资料整理工具（Course Material Organizer）
+﻿# 课程资料整理工具（Course Material Organizer）
 
 > 一个计划中的 Python 命令行小工具，帮助学生按课程和日期整理、查找学习资料。
 
@@ -16,7 +16,7 @@
 
 - 计划运行环境：Python 3.11 或更高版本，首版只使用 Python 标准库。
 - 现在可以先获取并阅读设计文档：
-  1. `git clone https://github.com/Starmaple312/course-material-organizer.git`
+  1. `git clone https://github.com/Starmaple312/24039100433-license-lab.git`
   2. 阅读 [docs/design.md](docs/design.md)，了解目标用户、规划功能和后续计划。
 - 功能实现并通过验证后，会在这里补充真实的安装与使用方式。
 
@@ -47,7 +47,7 @@
 
 项目目前处于设计阶段，欢迎通过 GitHub Issues 反馈需求、指出设计文档中的问题或提出改进建议：
 
-- [提交 Issue](https://github.com/Starmaple312/course-material-organizer/issues)
+- [提交 Issue](https://github.com/Starmaple312/24039100433-license-lab/issues)
 
 提交时请说明使用场景、期望效果，以及可以复现的步骤。代码贡献方式会在项目进入实现阶段后补充。
 
